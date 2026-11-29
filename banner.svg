@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t d">
+  <title id="t">Shahariar Niloy — Senior Software Engineer</title>
+  <desc id="d">A build log: frontend lighter, backend faster, every page measured. A bundle bar shrinks.</desc>
+  <style>
+    .bg{fill:#0E0F12}
+    .card{fill:#15171C;stroke:#262A33}
+    .name{font:600 44px ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#F2F3F5;letter-spacing:-1px}
+    .role{font:400 20px ui-sans-serif,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;fill:#9BA1AC}
+    .tag{font:500 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#9BA1AC}
+    .m{font:400 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#C9CDD4}
+    .dim{fill:#6B7280}.ok{fill:#5BD07B}.acc{fill:#7AA2FF}.fg{fill:#F2F3F5}
+    .l{opacity:0;animation:in .35s ease-out forwards}
+    .l1{animation-delay:.2s}.l2{animation-delay:.9s}.l3{animation-delay:1.3s}.l4{animation-delay:1.6s}.l5{animation-delay:1.9s}.l6{animation-delay:2.2s}.l7{animation-delay:3.6s}
+    .before{fill:#3A3F4A}
+    .after{fill:#7AA2FF;transform-box:fill-box;transform-origin:left center;animation:shrink 1.2s cubic-bezier(.2,.7,.2,1) 2.4s both}
+    .cursor{fill:#7AA2FF;animation:blink 1s steps(1) infinite}
+    @keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+    @keyframes shrink{from{transform:scaleX(1)}to{transform:scaleX(.45)}}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}.after{animation:none;transform:scaleX(.45)}.cursor{animation:none}}
+  </style>
+
+  <rect class="bg" width="1280" height="360" rx="20"/>
+
+  <!-- left: who -->
+  <text class="tag" x="64" y="98">~/shahariar-niloy</text>
+  <text class="name" x="64" y="158">Shahariar Niloy</text>
+  <text class="role" x="64" y="198">Senior Software Engineer · Dhaka</text>
+  <text class="role" x="64" y="230">I care about the kilobytes.</text>
+  <text class="tag" x="64" y="292"><tspan class="acc">shahariarniloy.com</tspan></text>
+
+  <!-- right: build log -->
+  <rect class="card" x="600" y="40" width="616" height="280" rx="14"/>
+  <circle cx="626" cy="64" r="5" fill="#3A3F4A"/><circle cx="644" cy="64" r="5" fill="#3A3F4A"/><circle cx="662" cy="64" r="5" fill="#3A3F4A"/>
+
+  <text class="m l l1" x="628" y="108"><tspan class="dim">$</tspan> npm run build</text>
+  <text class="m l l2" x="628" y="142"><tspan class="ok">✓</tspan> Compiled successfully</text>
+  <text class="m l l3" x="628" y="176"><tspan class="dim">Route</tspan><tspan class="dim" x="830">Size</tspan></text>
+  <text class="m l l4" x="628" y="204"><tspan class="dim">├</tspan> /frontend<tspan class="fg" x="830">lighter</tspan></text>
+  <text class="m l l5" x="628" y="232"><tspan class="dim">├</tspan> /backend<tspan class="fg" x="830">faster</tspan></text>
+  <text class="m l l6" x="628" y="260"><tspan class="dim">└</tspan> /every-page</text>
+
+  <g class="l l6">
+    <rect class="before" x="830" y="249" width="300" height="10" rx="2"/>
+    <rect class="after" x="830" y="249" width="300" height="10" rx="2"/>
+  </g>
+  <text class="m l l7" x="830" y="296"><tspan class="dim">measured,</tspan><tspan class="acc" x="936">then shipped</tspan></text>
+  <rect class="cursor" x="1068" y="282" width="10" height="18" rx="1"/>
+</svg>
